@@ -6,7 +6,7 @@ Celery
 QQLoginTool
 django_extensions
 elasticsearch==2.4.1
-django-haystack==3.0b2
+django-haystack==3.4.0
 # python-alipay-sdkopenssl
 django-crontab
 djangorestframework-jwt
